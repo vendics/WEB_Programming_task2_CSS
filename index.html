@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Я - студентка ВШЭ</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- ВНЕШНИЙ ФАЙЛ СТИЛЕЙ -->
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- ВНУТРЕННИЙ ТЕГ style (несколько стилей) -->
+    <style>
+        /* Пример: заголовок второго уровня с другим цветом */
+        h2 {
+            color: #003366;
+            text-transform: uppercase;
+            font-size: 20px;
+        }
+
+        /* Пример: класс для подписи под фото */
+        .photo-caption {
+            font-style: italic;
+            font-size: 14px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1 id="top">Я – студентка ВШЭ</h1>
+    <p>
+        <strong class="highlight">Высшая школа экономики</strong> —
+        один из ведущих университетов России.
+    </p>
+</header>
+
+<nav>
+    <!-- Навигация между страницами с классом nav-link -->
+    <a href="index.html" class="nav-link">Главная</a>
+    <a href="contact.html" class="nav-link">Обратная связь</a>
+</nav>
+
+<main id="main-content">
+    <article>
+        <section>
+            <h2>Обо мне</h2>
+            <p>
+                Меня зовут
+                <strong style="color:#ff6600;">Софья Максимовна Инина</strong>, <!-- inline-стиль -->
+                я студентка <em>Высшей школы экономики</em>,
+                обучаюсь на программе
+                <span class="important-text">«Прикладная математика»</span>.
+            </p>
+            <p>
+                Я интересуюсь математическим моделированием, анализом данных и современными
+                <span>информационными технологиями</span>.
+            </p>
+        </section>
+
+        <section>
+            <h2>Моя учёба в ВШЭ</h2>
+            <p>В процессе обучения я изучаю:</p>
+            <ul>
+                <li>матанализ, линейную алгебру и теорию вероятностей;</li>
+                <li>математическое моделирование и оптимизацию;</li>
+                <li>программирование и алгоритмы;</li>
+                <li>элементы машинного обучения и анализа данных.</li>
+            </ul>
+            <p>
+                ВШЭ даёт возможность участвовать в проектах, стажировках и научных исследованиях.
+            </p>
+        </section>
+
+        <section>
+            <h2>Почему я выбрала ВШЭ</h2>
+            <p>Для меня ВШЭ — это:</p>
+            <ol>
+                <li>Современные образовательные программы по прикладной математике.</li>
+                <li>Сильный преподавательский состав и интересные курсы.</li>
+                <li>Активная студенческая жизнь и множество возможностей для развития.</li>
+            </ol>
+        </section>
+    </article>
+
+    <aside>
+        <h3 style="text-decoration: underline;">Коротко</h3> <!-- ещё один inline-стиль -->
+        <p><strong>Имя:</strong> Софья Максимовна Инина</p>
+        <p><strong>Университет:</strong> ВШЭ</p>
+        <p><strong>Направление:</strong> Прикладная математика</p>
+
+        <h3>Фото</h3>
+        <figure>
+            <img src="./img.png" alt="Студентка ВШЭ">
+            <figcaption class="photo-caption">Я в кампусе ВШЭ.</figcaption>
+        </figure>
+    </aside>
+</main>
+
+<footer>
+    <p>&copy; 2027 Студентка ВШЭ. Все права защищены.</p>
+</footer>
+
+<!-- КНОПКА "НАВЕРХ" С position: fixed (стили в styles.css) -->
+<a href="#top" id="to-top">Наверх</a>
+
+</body>
+</html>
